@@ -14,15 +14,22 @@ export default async function BlogPage({ params }: PageProps) {
   }
 
   return (
-    <div className="max-w-3xl mx-auto">
-      <div className="bg-white rounded-xl shadow p-8">
-        <h1 className="text-4xl font-bold mb-6 text-gray-900">
-          {post.title}
-        </h1>
-
-        <p className="text-gray-700 text-lg leading-relaxed">
-          {post.content}
+    <div>
+      {/* Header Banner */}
+      <div className="mb-10 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 p-8 text-white shadow">
+        <h1 className="text-3xl font-bold">{post.title}</h1>
+        <p className="text-blue-100 mt-1 text-sm">
+          Blog Hub Article
         </p>
+      </div>
+
+      {/* Article Content */}
+      <div className="max-w-3xl mx-auto">
+        <div className="bg-white rounded-xl shadow p-8">
+          <p className="text-gray-700 text-lg leading-relaxed">
+            {post.content}
+          </p>
+        </div>
       </div>
     </div>
   );
